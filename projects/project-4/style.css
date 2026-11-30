@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Optional: Keep both navbars pinned to the top on scroll */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Top Navbar Styling */
+.top-nav {
+  background-color: #222;
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 8px 0;
+}
+
+/* Bottom Navbar Styling */
+.main-nav {
+  background-color: #3A506B;
+  color: #FAF8F4;
+  padding: 16px 0;
+  border-bottom: 1px solid #eaeaea;
+}
