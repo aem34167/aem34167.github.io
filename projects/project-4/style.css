@@ -10,7 +10,9 @@
   top: 0;
   z-index: 1000;
 }
-
+.top-nav .nav-container {
+  justify-content: flex-end;
+}
 .nav-container {
   display: flex;
   justify-content: space-between;
@@ -46,3 +48,79 @@
   padding: 16px 0;
   border-bottom: 1px solid #eaeaea;
 }
+hero {
+  display: block;
+}
+
+hero > div {
+  max-width: auto;
+  margin: 0;
+  padding: 0;
+}
+
+hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.homepage-content .heading{
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+.homepage-content {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+.homepage-content .grid{
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+};
+.exhibitions .h2, .collections .h2 {
+  text-align: center;
+}
+.exhibitions .grid, .collections .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+.homepage.events {
+  background-color: #3A506B;
+}
+
+.feature {
+    display: flex;
+    gap: 20px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0;
+    background-color: #3A506B;
+      }
+.feature.reverse {
+    flex-direction: row-reverse;
+      }
+.feature-image {
+    flex-basis: 300px;
+      }
+.feature-description {
+    flex-grow: 1;
+    padding: 20px;
+      }
+
+.membership {
+    background-color: #FAF8F4;
+    color: #3A506B;
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+} 
