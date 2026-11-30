@@ -3,7 +3,18 @@
   margin: 0;
   padding: 0;
 }
-
+.fraunces{
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+.homepage-content .info-item + .info-item {
+  border-left: 2px solid black;
+  padding-left: 20px;
+}
 /* Optional: Keep both navbars pinned to the top on scroll */
 .site-header {
   position: sticky;
@@ -68,6 +79,7 @@ hero img {
   margin: 20px auto;
   padding: 0 20px;
   text-align: center;
+  font-family: 'Fraunces', serif;
 }
 .homepage-content {
   max-width: 1200px;
@@ -81,8 +93,9 @@ hero img {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
-};
-.exhibitions .h2, .collections .h2 {
+}
+.exhibitions h2,
+.collections h2 {
   text-align: center;
 }
 .exhibitions .grid, .collections .grid {
@@ -125,3 +138,56 @@ hero img {
     max-width: 1200px;
     margin: 0 auto;
 } 
+.info-item li {
+    list-style: none;
+    text-align: center;
+}
+ .multi-footer {
+  background-color: #0B132B;
+  color: #eeeeee;
+  padding: 40px 0 20px 0;
+  font-family: sans-serif;
+}
+
+.footer-col h3 {
+  color: #FAF8F4;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  font-family: 'Josefin Slab', serif;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul a {
+  color: #a0a0a0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-col ul a:hover {
+  color: #ffffff;
+}
