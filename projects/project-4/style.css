@@ -114,10 +114,11 @@ hero img {
 .feature-description {
     flex-grow: 1;
     padding: 20px;
+    color: #FAF8F4;
       }
 
 .membership {
-    background-color: #FAF8F4;
+    background-color: white;
     color: #3A506B;
     padding: 40px 20px;
     text-align: center;
