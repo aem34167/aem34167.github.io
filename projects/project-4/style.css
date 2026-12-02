@@ -18,7 +18,39 @@
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
+  gap: 10px;
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card {
+  border: 1px solid #ccc;
+  width: 450px;
+  line-height: 0;
+}
+
+.card h3 {
+  font-family: 'Fraunces', serif;
+  text-transform: uppercase;
+  background-color: #0B132B;
+  color: #FAF8F4;
+  margin: 0;
+}
+
+.card p {
+  background-color: #0B132B;
+  color: #3A506B;
+  margin: 0;
+}
+
+.card h3, .card p {
+  padding: 10px;
+  line-height: 0;
+}
+
 .homepage-content .info-item + .info-item {
   border-left: 2px solid black;
   padding-left: 20px;
