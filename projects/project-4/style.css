@@ -21,7 +21,7 @@
   gap: 10px;
 }
 
-img {
+.flex img {
   max-width: 100%;
   height: auto;
 }
@@ -47,7 +47,7 @@ img {
 }
 
 .card h3, .card p {
-  padding: 10px;
+  padding: 20px;
   line-height: 0;
 }
 
@@ -137,6 +137,7 @@ hero img {
 .exhibitions h2,
 .collections h2 {
   text-align: center;
+  margin: 20px 0;
 }
 .exhibitions .grid, .collections .grid {
   display: grid;
