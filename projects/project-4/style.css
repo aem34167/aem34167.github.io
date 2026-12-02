@@ -11,6 +11,14 @@
     "SOFT" 0,
     "WONK" 0;
 }
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
 .homepage-content .info-item + .info-item {
   border-left: 2px solid black;
   padding-left: 20px;
