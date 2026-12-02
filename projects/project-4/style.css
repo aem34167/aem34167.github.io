@@ -45,19 +45,16 @@
   margin: 0 auto;
 }
 
-.exhibitions a,
-.collections a {
-  align-self: flex-end;
-  margin: 20px 20px 0 0;
-}
-
 .collections a, .exhibitions a {
   text-decoration: none;
-  color: inherit;
   background-color: #5BC0BE;
   padding: 10px 20px;
   border-radius: 100px; 
-  align-self: right;
+  align-self: flex-end;
+  margin: 20px 20px 0 0;
+  color: #0B132B;
+  font-weight: bold;
+  font-family: 'Fraunces', serif;
 }
 
 .card {
