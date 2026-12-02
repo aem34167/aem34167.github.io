@@ -56,6 +56,11 @@
   font-weight: bold;
   font-family: 'Fraunces', serif;
 }
+a :hover {
+  background-color: #0B132B;
+  color: #FAF8F4;
+  transform: scale (1.05);
+}
 
 .card {
   border: 1px solid #ccc;
