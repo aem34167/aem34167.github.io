@@ -3,6 +3,28 @@
   margin: 0;
   padding: 0;
 }
+.top-nav .nav-links a:hover {
+  color: #3A506B;
+}
+
+.main-nav .nav-links a:hover {
+  color: #0B132B;
+}
+
+.ticket-button {
+  display: inline-block;
+  padding: 10px;
+  border-radius: 999px;
+  background-color: #5BC0BE;
+  color: #0B132B !important;
+  font-weight: bold;
+}
+
+.ticket-button:hover {
+  background-color: #FAF8F4;
+  color: #0B132B !important;
+}
+
 .fraunces{
   font-family: "Fraunces", serif;
   font-optical-sizing: auto;
@@ -21,7 +43,31 @@
     align-items: center;
     flex-wrap: wrap;
   }
+   .main-nav .nav-container,
+  .main-nav .nav-links {
+    flex-wrap: wrap;
+  }
+
+  .main-nav .nav-container {
+    gap: 12px;
+  }
+
+  .homepage-content .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature,
+  .feature.reverse {
+    flex-direction: column;
+  }
+
+  .feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
 }
+
 .flex {
   display: flex;
   justify-content: space-between;
@@ -51,15 +97,16 @@
   padding: 10px 20px;
   border-radius: 100px; 
   align-self: flex-end;
-  margin: 20px 20px 0 0;
+  margin: 20px;
   color: #0B132B;
   font-weight: bold;
   font-family: 'Fraunces', serif;
 }
-a :hover {
+
+.exhibitions a:hover,
+.collections a:hover {
   background-color: #0B132B;
   color: #FAF8F4;
-  transform: scale (1.05);
 }
 
 .card {
@@ -68,8 +115,10 @@ a :hover {
   line-height: 0;
   width: 100%;
 }
-
-.exhibitions .card h3 {
+.exhibitions h2, .collections h2 {
+  text-transform: uppercase;
+}
+.exhibitions .card h2 {
   font-family: 'Fraunces', serif;
   text-transform: uppercase;
   background-color: #0B132B;
@@ -77,7 +126,7 @@ a :hover {
   margin: 0;
 }
 
-.collections .card h3 {
+.collections .card h2 {
   font-family: 'Fraunces', serif;
   text-transform: uppercase;
   background-color: #3A506B;
@@ -97,7 +146,7 @@ a :hover {
   margin: 0;
 }
 
-.card h3, .card p {
+.card h2, .card p {
   padding: 20px;
   line-height: 0;
 }
@@ -126,8 +175,10 @@ a :hover {
 
 .nav-links {
   display: flex;
+  align-items: center;
   list-style: none;
   gap: 20px;
+  font-family: 'Fraunces', serif;
 }
 
 .nav-links a {
@@ -137,7 +188,7 @@ a :hover {
 
 /* Top Navbar Styling */
 .top-nav {
-  background-color: #222;
+  background-color: #0B132B;
   color: #fff;
   font-size: 0.85rem;
   padding: 8px 0;
@@ -185,10 +236,10 @@ hero img {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-.exhibitions h2,
-.collections h2 {
+.exhibitions h3,
+.collections h3 {
   text-align: center;
-  margin: 20px 0;
+  margin: 20px;
 }
 .exhibitions .grid, .collections .grid {
   display: grid;
@@ -215,7 +266,11 @@ hero img {
       }
 .feature-image {
     flex-basis: 300px;
-      }
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .feature-description {
     flex-grow: 1;
     padding: 20px;
