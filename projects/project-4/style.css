@@ -16,6 +16,22 @@
   max-width: 100%;
   height: auto;
 }
+.feature .button, .membership .button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background-color: #5BC0BE;
+  color: #0B132B;
+  font-weight: bold;
+  font-family: 'Fraunces', serif;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.feature .button:hover {
+  background-color: #0B132B;
+  color: #FAF8F4;
+}
 
 .ticket-button {
   display: inline-block;
