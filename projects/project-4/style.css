@@ -16,6 +16,13 @@
   max-width: 100%;
   height: auto;
 }
+.artist-grid .card {
+  min-height: 420px;
+}
+.artist-grid .card img {
+  height: 320px;
+  object-fit: cover;
+}
 .feature .button, .membership .button {
   display: inline-block;
   padding: 10px 20px;
@@ -314,7 +321,17 @@ hero img {
     flex-grow: 1;
     padding: 20px;
     color: #FAF8F4;
+    text-align: center;
+    padding: 20px;
+    margin: 0 auto;
       }
+  .feature-description p {
+    margin-block: auto;
+      }
+
+.feature-description h2 {
+  margin-bottom: 12px;
+}
 
 .membership {
     background-color: white;
@@ -469,6 +486,7 @@ hero img {
   .feature,
   .feature.reverse {
     flex-direction: column;
+    margin-top: 24px;
   }
 
   .feature img {
