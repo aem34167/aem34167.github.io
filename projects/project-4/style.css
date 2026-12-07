@@ -10,6 +10,12 @@
 .main-nav .nav-links a:hover {
   color: #0B132B;
 }
+.main-nav .logo img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
 
 .ticket-button {
   display: inline-block;
@@ -24,6 +30,38 @@
   background-color: #FAF8F4;
   color: #0B132B !important;
 }
+.menu-toggle { 
+  display: none; 
+  border: 0;
+  background-color: transparent;
+  color: #FAF8F4;
+  font-size: 2rem;
+  line-height: 1;
+  padding: 8px;
+  cursor: pointer;
+}
+.hero-image {
+  position: relative;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  justify-content: left;
+  color: white;
+  text-align: center;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0));
+}
 
 .fraunces{
   font-family: "Fraunces", serif;
@@ -33,40 +71,14 @@
     "SOFT" 0,
     "WONK" 0;
 }
-@media screen and (max-width: 768px) {
-  .card {
-    width: 275px;
-    
-  }
-  .flex {
-    flex-direction: column;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-   .main-nav .nav-container,
-  .main-nav .nav-links {
-    flex-wrap: wrap;
+#toggle-nav-btn {
+    display: none;
+    position: absolute;
+    right: 1em;
+    top: 1em;
   }
 
-  .main-nav .nav-container {
-    gap: 12px;
-  }
 
-  .homepage-content .grid {
-    grid-template-columns: 1fr;
-  }
-
-  .feature,
-  .feature.reverse {
-    flex-direction: column;
-  }
-
-  .feature img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-}
 
 .flex {
   display: flex;
@@ -81,6 +93,11 @@
 .flex img {
   max-width: 100%;
   height: auto;
+}
+.card h2,
+.card p {
+  padding: 20px;
+  line-height: 1.4;
 }
 
 .exhibitions,
@@ -125,7 +142,13 @@
   color: #FAF8F4;
   margin: 0;
 }
-
+.collections .flex {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+  padding: 20px;
+}
 .collections .card h2 {
   font-family: 'Fraunces', serif;
   text-transform: uppercase;
@@ -305,17 +328,18 @@ hero img {
 }
 
 .footer-container {
-  max-width: 1200px;
+  
   margin: 0 auto;
   padding: 0 20px;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
   justify-content: space-between;
 }
 
 .footer-col {
   flex: 1;
-  min-width: 250px;
+  min-width: 0px;
   margin-bottom: 20px;
 }
 
@@ -337,4 +361,72 @@ hero img {
 
 .footer-col ul a:hover {
   color: #ffffff;
+}
+@media screen and (max-width: 768px) {
+  .main-nav {overflow: hidden;}
+  #toggle-nav-btn {
+        display: block;
+    }
+     .menu-toggle { display: block; }
+  .main-nav .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 100%;
+  }
+  .collections .flex {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav.is-open .nav-links { display: flex; }
+    #main-nav {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.5s ease-out;
+    }
+    #main-nav li {
+      display: block;
+    }
+    body.nav-open #main-nav {
+      grid-template-rows: 1fr;
+    }
+    .main-nav .nav-links {
+      overflow: hidden;
+    }
+    #toggle-nav-btn {
+      display: block; /* display button beneath breakpoint */
+    }
+  
+  .card {
+    width: 275px;
+    
+  }
+  .flex {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+   .main-nav .nav-container,
+  .main-nav .nav-links {
+    flex-wrap: wrap;
+  }
+
+  .main-nav .nav-container {
+    gap: 12px;
+  }
+
+  .homepage-content .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature,
+  .feature.reverse {
+    flex-direction: column;
+  }
+
+  .feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
 }

@@ -8,7 +8,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
-</head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+  </head>
 <body>
     <header class="site-header">
   <!-- Top Utility Bar -->
@@ -25,22 +29,32 @@
   <!-- Main Navigation Bar -->
   <nav class="main-nav" aria-label="Main Navigation">
     <div class="nav-container">
-      <a href="#" class="logo">Brand</a>
+      <a href="#" class="logo">
+  <img src="images/aurora_branding_logo.svg" alt="Aurora Art Museum"></a>
+      <button class="menu-toggle" type="button">☰</button>
       <ul class="nav-links">
         <li><a href="#">Home</a></li>
         <li><a href="#">Exhibitions</a></li>
         <li><a href="#">Visit</a></li>
-        <li><a href="#">Collections</a></li>
+        <li><a href="collection.html">Collections</a></li>
         <li><a href="#">Artists</a></li>
         <li><a href="#">Events</a></li>
         <li><a class="ticket-button" href="#">Buy Tickets</a></li>
+        
+        
       </ul>
     </div>
   </nav>
 </header>
 <hero>
-<div class="hero-image">
+<div class="hero-container">
+  <div class="hero-image">
    <img src="https://picsum.photos/1440/500" alt="Aurora Art Museum">
+   <div class="hero-content">
+   <h1>Art in a New Light</h1>
+</div>
+</div>
+
 </div>
 </hero>
 
@@ -89,7 +103,7 @@
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
     </div>
 </div>
-<a href="#">See More ></a>
+<a class="button" href="#">See More ></a>
 </div>
 
 <div class="collections">
@@ -115,7 +129,7 @@
     </div>
   
 </div>
-<a href="#">See More ></a>
+<a class="button"href="#">See More ></a>
 </div>
 
 <div class="feature">
@@ -128,6 +142,7 @@
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas,
             voluptate.
           </p>
+          <a class="button"href="#">Learn More ></a>
         </div>
 </div>
 
@@ -138,6 +153,7 @@
           <p>
             Membership offers more than just access to the museum—it opens the door to exclusive perks, memorable experiences, and exciting opportunities. Enjoy special benefits, discover new ways to engage with art and culture, connect with fellow museum enthusiasts, and take advantage of experiences designed especially for members!
           </p>
+          <a class="button"href="#">Memberships ></a>
         </div>
 </div>
       <div class="feature reverse">
@@ -150,6 +166,7 @@
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas,
             voluptate.
           </p>
+          <a class="button"href="#">Learn More ></a>
         </div>
         </div>
 
