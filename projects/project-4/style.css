@@ -80,6 +80,10 @@ li {
   max-width:600px;
   margin: 0 auto;
 }
+.home-page .feature-description p,
+.home-page .membership .description p {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+}
 
 .button:hover {
   background-color: #0B132B;
@@ -455,8 +459,14 @@ hero img {
   max-width: 1400px;
 }
 .join-give-page .grid > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   min-height: 320px;
   padding: 32px;
+}
+.join-give-page .grid .button {
+  align-self: center;
 }
 .artist-profile-page .grid {
   max-width: 1400px;
@@ -526,6 +536,9 @@ hero img {
   width: fit-content;
   margin: 20px auto;
 }
+.visit-page .feature {
+  margin-top: 60px;
+}
 
 .feature-description {
     flex-grow: 1;
@@ -543,6 +556,59 @@ hero img {
 .events-page .feature-description .button {
   align-self: center;
   margin-top: auto;
+}
+.learn-page .feature-description {
+  display: flex;
+  flex-direction: column;
+}
+.learn-page .feature-description .button {
+  align-self: center;
+  margin-top: auto;
+}
+.home-page .feature-description {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.home-page .feature-description p {
+  margin-block: 0;
+  margin-inline: 0;
+}
+.home-page .feature-description .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.home-page .feature.reverse .feature-description {
+  text-align: right;
+}
+.home-page .feature.reverse .feature-description p {
+  align-self: flex-end;
+}
+.home-page .feature.reverse .feature-description .button {
+  align-self: flex-end;
+}
+.exhibitions-page .feature-description {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.exhibitions-page .feature-description p {
+  margin-block: 0;
+  margin-inline: 0;
+}
+.exhibitions-page .feature-description .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.exhibitions-page .feature.reverse .feature-description {
+  text-align: right;
+}
+.exhibitions-page .feature.reverse .feature-description p {
+  margin-left: auto;
+  margin-right: 0;
+}
+.exhibitions-page .feature.reverse .feature-description .button {
+  align-self: flex-end;
 }
   .feature-description p {
     margin-block: auto;
