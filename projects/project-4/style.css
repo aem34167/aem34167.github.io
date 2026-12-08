@@ -3,12 +3,25 @@
   margin: 0;
   padding: 0;
 }
+li {
+  font-family: 'Inter', sans-serif;
+}
 .top-nav .nav-links a:hover {
   color: #3A506B;
 }
 
 .main-nav .nav-links a:hover {
   color: #0B132B;
+}
+.artist-grid > a.card {
+  display: block;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  text-decoration: none;
+  align-self: stretch;
 }
 .main-nav .logo img {
   display: block;
@@ -71,6 +84,22 @@
 .button:hover {
   background-color: #0B132B;
   color: #FAF8F4;
+}
+
+.artist-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 30px;
+}
+.artist-navigation .button {
+  margin-top: 0;
+}
+.artist-navigation .button:last-child {
+  margin-left: auto;
 }
 
 .ticket-button {
@@ -187,12 +216,26 @@
   background-color: #0B132B;
   color: #FAF8F4;
 }
+.collections .artist-grid > a.card:hover {
+  background-color: transparent;
+  color: inherit;
+}
 
 .card {
   border: 1px solid #ccc;
   max-width: 450px;
   line-height: 0;
   width: 100%;
+}
+.join-give-page .col1 h2, .join-give-page .col2 h2 {
+  margin-bottom: 16px;
+}
+p, li{
+  line-height: 1.4;
+  font-family: 'Inter', sans-serif;
+}
+.join-give-page .col1 li {
+  color: #FAF8F4;
 }
 .exhibitions h3, .collections h3 {
   text-transform: uppercase;
@@ -268,6 +311,9 @@
   align-items: center;
   list-style: none;
   gap: 20px;
+}
+
+.nav-links li { 
   font-family: 'Fraunces', serif;
 }
 
@@ -405,6 +451,53 @@ hero img {
   color: #FAF8F4;
   font-family: 'Inter', sans-serif;
 }
+.join-give-page .grid {
+  max-width: 1400px;
+}
+.join-give-page .grid > div {
+  min-height: 320px;
+  padding: 32px;
+}
+.artist-profile-page .grid {
+  max-width: 1400px;
+}
+.artist-profile-page .grid > div {
+  min-height: 220px;
+  padding: 16px;
+}
+.artist-profile-page .grid .col1 img {
+  display: block;
+  width: 100%;
+  height: 580px;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.artist-profile-page .grid .col1 {
+  background-color: transparent;
+  padding: 0;
+}
+.artist-profile-page .grid .col2 {
+  background-color: #3A506B;
+  text-align: left;
+}
+.artist-profile-page .grid .col2 h3,
+.artist-profile-page .grid .col2 p {
+  color: #FAF8F4;
+}
+.artist-profile-page .grid .col2 h2 {
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+.artist-profile-page .grid .col2 h3 {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+.artist-profile-page .grid .col2 p {
+  max-width: 50ch;
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
 
 .container {
   max-width: 1200px;
@@ -418,6 +511,9 @@ hero img {
   list-style: none;
   text-align: center;
   line-height: 1.4;
+}
+.join-give-page .container p + h3 {
+  margin-top: 24px;
 }
 
 .feature-image,
@@ -440,9 +536,17 @@ hero img {
     margin: 0 auto;
     font-size: clamp(1rem, 2vw, 1.5rem);
       }
+.events-page .feature-description {
+  display: flex;
+  flex-direction: column;
+}
+.events-page .feature-description .button {
+  align-self: center;
+  margin-top: auto;
+}
   .feature-description p {
     margin-block: auto;
-     max-width: 60ch;
+     max-width: 30ch;
     margin-inline: auto;
       }
 
