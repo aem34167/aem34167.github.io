@@ -16,8 +16,21 @@
   max-width: 100%;
   height: auto;
 }
+.main-nav a[aria-current="page"] {
+  font-weight: 900;
+  color: #FAF8F4;
+  font-style: italic;
+}
+.site-header a[aria-current="page"] {
+  font-weight: 900;
+  color: #FAF8F4;
+  font-style: italic;
+}
 .artist-grid .card {
   min-height: 420px;
+  width: 100%;
+  max-width: none;
+  min-height: 480px; 
 }
 .feature li {
   list-style: none;
@@ -26,7 +39,7 @@
   line-height: 1.4;
 }
 .artist-grid .card img {
-  height: 320px;
+  height: 380px;
   object-fit: cover;
 }
 .top-title {
@@ -412,6 +425,11 @@ hero img {
   flex: 1 1 0;
   min-width: 0;
 }
+.visit-button {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+}
 
 .feature-description {
     flex-grow: 1;
@@ -424,6 +442,8 @@ hero img {
       }
   .feature-description p {
     margin-block: auto;
+     max-width: 60ch;
+    margin-inline: auto;
       }
 
 .feature-description h2 {
@@ -620,6 +640,10 @@ hero img {
     .homepage-content .info-item:first-child p {
   text-align: center;
 }
+.main-nav a[aria-current="page"] {
+         font-weight: 900;
+        font-style: italic;
+        }
 .grid {
   grid-template-columns: 1fr;
 }
@@ -635,6 +659,9 @@ hero img {
   border: 0;
   padding: 20px 0 0;
 }
+ .collections .artist-grid {
+    grid-template-columns: 1fr;
+  }
 
     .feature-image,
   .feature-description {
