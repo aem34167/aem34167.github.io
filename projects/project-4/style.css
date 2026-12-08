@@ -36,7 +36,7 @@
   padding: 20px;
   text-transform: uppercase;
 }
-.feature .button, s.membership .button {
+.button{
   display: inline-block;
   padding: 10px 20px;
   border-radius: 999px;
@@ -55,7 +55,7 @@
   margin: 0 auto;
 }
 
-.feature .button:hover {
+.button:hover {
   background-color: #0B132B;
   color: #FAF8F4;
 }
@@ -337,6 +337,7 @@ hero img {
     margin: 0 auto;
     padding: 0;
     background-color: #3A506B;
+    margin-top: 20px;
  }
 .feature.reverse {
     flex-direction: row-reverse;
@@ -349,12 +350,62 @@ hero img {
   width: 100%;
   height: auto;
 }
-.grid .two-column {
+.grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
-  padding: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  text-align: center;
+  margin: 20px auto;
 } 
+
+.grid li {
+  list-style: none;
+  text-align: center;
+  line-height: 1.4;
+}
+.grid .col1 {
+  text-align: center;
+  background-color: #3A506B;
+  
+}
+.grid .col1 h2 {
+  color: #FAF8F4;
+  font-family: 'Fraunces', serif;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.grid .col2 {
+  text-align: center;
+  background-color: #0B132B;
+}
+
+.grid .col2 h2 {
+  color: #FAF8F4;
+  font-family: 'Fraunces', serif;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+}
+.grid .col2 li {
+  color: #FAF8F4;
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.container li {
+  list-style: none;
+  text-align: center;
+  line-height: 1.4;
+}
 
 .feature-image,
 .feature-description {
@@ -485,7 +536,9 @@ hero img {
     padding-left: 0;
     padding-top: 20px;
   }
-
+.grid {
+  grid-template-columns: 1fr;
+}
     .feature-image,
   .feature-description {
     flex: initial;
@@ -557,6 +610,8 @@ hero img {
   grid-template-columns: 1fr;
 }
 }
+
+
 @media screen and (max-width: 768px) {
   .main-nav {overflow: hidden;}
   #toggle-nav-btn {
@@ -564,6 +619,9 @@ hero img {
     }
     .homepage-content .info-item:first-child p {
   text-align: center;
+}
+.grid {
+  grid-template-columns: 1fr;
 }
 .homepage-content .info-item + .info-item::before {
   content: "";
