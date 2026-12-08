@@ -23,7 +23,14 @@
   height: 320px;
   object-fit: cover;
 }
-.feature .button, .membership .button {
+.top-title {
+  text-align: center;
+  margin: 20px auto;
+  font-family: 'Fraunces', serif;
+  padding: 20px;
+  text-transform: uppercase;
+}
+.feature .button, s.membership .button {
   display: inline-block;
   padding: 10px 20px;
   border-radius: 999px;
@@ -33,6 +40,13 @@
   font-family: 'Fraunces', serif;
   text-decoration: none;
   margin-top: 20px;
+}
+
+.membership .description {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  line-height: 1.4;
+  max-width:600px;
+  margin: 0 auto;
 }
 
 .feature .button:hover {
@@ -160,6 +174,10 @@
   line-height: 0;
   width: 100%;
 }
+.exhibitions h3, .collections h3 {
+  text-transform: uppercase;
+  font-size: 1.5rem;
+}
 .exhibitions h2, .collections h2 {
   text-transform: uppercase;
 }
@@ -189,6 +207,7 @@
   background-color: #0B132B;
   color: #FAF8F4;
   margin: 0;
+  text-align: right;
 }
 
 .collections .card p {
@@ -311,9 +330,11 @@ hero img {
     margin: 0 auto;
     padding: 0;
     background-color: #3A506B;
-      }
+ }
 .feature.reverse {
     flex-direction: row-reverse;
+    margin-top: 20px;
+    margin-bottom: 20px;
       }
 
 .feature-image img {
@@ -336,6 +357,7 @@ hero img {
     text-align: center;
     padding: 20px;
     margin: 0 auto;
+    font-size: clamp(1rem, 2vw, 1.5rem);
       }
   .feature-description p {
     margin-block: auto;
@@ -373,7 +395,8 @@ hero img {
 }
 
 .footer-container {
-  
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
   display: grid;
@@ -386,6 +409,7 @@ hero img {
   flex: 1;
   min-width: 0px;
   margin-bottom: 20px;
+  text-align: center;
 }
 
 .footer-col ul {
@@ -510,4 +534,7 @@ hero img {
     width: 100%;
     height: auto;
   }
+  .footer-container {
+  grid-template-columns: 1fr;
+}
 }
