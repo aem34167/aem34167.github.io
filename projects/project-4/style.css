@@ -19,6 +19,12 @@
 .artist-grid .card {
   min-height: 420px;
 }
+.feature li {
+  list-style: none;
+  text-align: center;
+  font-size: clamp(.5rem, 1.5vw, 1.5rem);
+  line-height: 1.4;
+}
 .artist-grid .card img {
   height: 320px;
   object-fit: cover;
@@ -91,6 +97,7 @@
   background: rgba(11, 19, 43, 0.5);
   padding: 0.4em 0.7em;
   border-radius: 6px;
+  font-family: 'Fraunces', serif;
 }
 
 .hero-content {
@@ -342,7 +349,12 @@ hero img {
   width: 100%;
   height: auto;
 }
-
+.grid .two-column {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+} 
 
 .feature-image,
 .feature-description {
@@ -462,11 +474,110 @@ hero img {
 .collections .card p {
   line-height: 1.4;
 }
+@media screen and (max-width: 320px) {
+  .main-nav {overflow: hidden;}
+  #toggle-nav-btn {
+        display: block;
+    }
+    .homepage-content .info-item + .info-item {
+    border-left: 0;
+    border-top: 2px solid black;
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+    .feature-image,
+  .feature-description {
+    flex: initial;
+  }
+     .menu-toggle { display: block; }
+  .main-nav .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 100%;
+  }
+  .collections .flex {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav.is-open .nav-links { display: flex; }
+    #main-nav {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.5s ease-out;
+    }
+    #main-nav li {
+      display: block;
+    }
+    body.nav-open #main-nav {
+      grid-template-rows: 1fr;
+    }
+    .main-nav .nav-links {
+      overflow: hidden;
+    }
+    #toggle-nav-btn {
+      display: block; /* display button beneath breakpoint */
+    }
+  
+  .card {
+    width: 275px;
+    
+  }
+  .flex {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+   .main-nav .nav-container,
+  .main-nav .nav-links {
+    flex-wrap: wrap;
+  }
+
+  .main-nav .nav-container {
+    gap: 12px;
+  }
+
+  .homepage-content .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature,
+  .feature.reverse {
+    flex-direction: column;
+    margin-top: 24px;
+  }
+
+  .feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .footer-container {
+  grid-template-columns: 1fr;
+}
+}
 @media screen and (max-width: 768px) {
   .main-nav {overflow: hidden;}
   #toggle-nav-btn {
         display: block;
     }
+    .homepage-content .info-item:first-child p {
+  text-align: center;
+}
+.homepage-content .info-item + .info-item::before {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 2px;
+  margin: 0 auto 20px;
+  background: black;
+}
+.homepage-content .info-item + .info-item {
+  border: 0;
+  padding: 20px 0 0;
+}
+
     .feature-image,
   .feature-description {
     flex: initial;
